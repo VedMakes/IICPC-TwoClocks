@@ -1,0 +1,92 @@
+[
+  {
+    "workload": "burst",
+    "variant": "baseline",
+    "trial": 1
+  },
+  {
+    "workload": "burst",
+    "variant": "optimized",
+    "trial": 1
+  },
+  {
+    "workload": "burst",
+    "variant": "ablation",
+    "trial": 1
+  },
+  {
+    "workload": "pressure",
+    "variant": "optimized",
+    "trial": 1
+  },
+  {
+    "workload": "pressure",
+    "variant": "ablation",
+    "trial": 1
+  },
+  {
+    "workload": "pressure",
+    "variant": "baseline",
+    "trial": 1
+  },
+  {
+    "workload": "burst",
+    "variant": "optimized",
+    "trial": 2
+  },
+  {
+    "workload": "burst",
+    "variant": "ablation",
+    "trial": 2
+  },
+  {
+    "workload": "burst",
+    "variant": "baseline",
+    "trial": 2
+  },
+  {
+    "workload": "pressure",
+    "variant": "ablation",
+    "trial": 2
+  },
+  {
+    "workload": "pressure",
+    "variant": "baseline",
+    "trial": 2
+  },
+  {
+    "workload": "pressure",
+    "variant": "optimized",
+    "trial": 2
+  },
+  {
+    "workload": "burst",
+    "variant": "ablation",
+    "trial": 3
+  },
+  {
+    "workload": "burst",
+    "variant": "baseline",
+    "trial": 3
+  },
+  {
+    "workload": "burst",
+    "variant": "optimized",
+    "trial": 3
+  },
+  {
+    "workload": "pressure",
+    "variant": "baseline",
+    "trial": 3
+  },
+  {
+    "workload": "pressure",
+    "variant": "optimized",
+    "trial": 3
+  },
+  {
+    "workload": "pressure",
+    "variant": "ablation",
+    "trial": 3
+  }
+]

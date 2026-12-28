@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+*.log
+*.tmp
+*.zip
+.DS_Store
+/public-inputs.json
+
+# Track the public practice run and the raw records needed for offline auditing.
+/results/*
+!/results/practice.json
+!/results/practice_evidence/
+/results/practice_evidence/*
+!/results/practice_evidence/inputs.json
+!/results/practice_evidence/oracle.json
+!/results/practice_evidence/order.json
+!/results/practice_evidence/burst-*.json
+!/results/practice_evidence/pressure-*.json

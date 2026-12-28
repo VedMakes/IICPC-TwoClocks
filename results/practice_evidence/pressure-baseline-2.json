@@ -1,0 +1,3722 @@
+{
+  "trigger_ms": 399.9828390000175,
+  "finish_ms": 16073.453674999997,
+  "steps": [
+    {
+      "step": 0,
+      "admitted": [
+        "s0",
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 128,
+          "via": "stock",
+          "position": 128,
+          "emitted": 1,
+          "ms": 56.729669999981525
+        }
+      ],
+      "action": "one",
+      "active": 4,
+      "queued": 0,
+      "start_ms": 0.0017009999737638282,
+      "end_ms": 57.04474399999526,
+      "arrivals": [
+        "s0",
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "step": 1,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 129,
+          "emitted": 2,
+          "ms": 48.694413000021086
+        },
+        {
+          "request": "s1",
+          "n": 128,
+          "via": "stock",
+          "position": 128,
+          "emitted": 1,
+          "ms": 58.77523399999518
+        }
+      ],
+      "action": "one",
+      "active": 4,
+      "queued": 0,
+      "start_ms": 57.047271999977056,
+      "end_ms": 164.5779919999768,
+      "arrivals": []
+    },
+    {
+      "step": 2,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 130,
+          "emitted": 3,
+          "ms": 50.01735799999096
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 129,
+          "emitted": 2,
+          "ms": 50.46388499999921
+        },
+        {
+          "request": "s2",
+          "n": 128,
+          "via": "stock",
+          "position": 128,
+          "emitted": 1,
+          "ms": 70.21690700003091
+        }
+      ],
+      "action": "one",
+      "active": 4,
+      "queued": 0,
+      "start_ms": 164.58086499994806,
+      "end_ms": 335.35729499999434,
+      "arrivals": []
+    },
+    {
+      "step": 3,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 131,
+          "emitted": 4,
+          "ms": 64.62840100004996
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 130,
+          "emitted": 3,
+          "ms": 57.3355139999876
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 129,
+          "emitted": 2,
+          "ms": 53.1592830000136
+        },
+        {
+          "request": "s3",
+          "n": 128,
+          "via": "stock",
+          "position": 128,
+          "emitted": 1,
+          "ms": 65.14664200005882
+        }
+      ],
+      "action": "one",
+      "active": 4,
+      "queued": 0,
+      "start_ms": 335.3605319999815,
+      "end_ms": 575.7152579999456,
+      "arrivals": []
+    },
+    {
+      "step": 4,
+      "admitted": [
+        "p0",
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 132,
+          "emitted": 5,
+          "ms": 58.17191599999205
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 131,
+          "emitted": 4,
+          "ms": 53.47458300002472
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 130,
+          "emitted": 3,
+          "ms": 63.79490999995596
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 129,
+          "emitted": 2,
+          "ms": 64.02980699999716
+        },
+        {
+          "request": "p0",
+          "n": 128,
+          "via": "stock",
+          "position": 128,
+          "emitted": null,
+          "ms": 67.19389299996692
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 575.7183179999856,
+      "end_ms": 883.0986359999997,
+      "arrivals": [
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7"
+      ]
+    },
+    {
+      "step": 5,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 133,
+          "emitted": 6,
+          "ms": 68.23828399990362
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 132,
+          "emitted": 5,
+          "ms": 67.65738499996132
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 131,
+          "emitted": 4,
+          "ms": 59.59364299997105
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 130,
+          "emitted": 3,
+          "ms": 45.45754000002944
+        },
+        {
+          "request": "p0",
+          "n": 128,
+          "via": "stock",
+          "position": 256,
+          "emitted": null,
+          "ms": 38.41613099996266
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 883.1025729999737,
+      "end_ms": 1162.5527669999656,
+      "arrivals": []
+    },
+    {
+      "step": 6,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 134,
+          "emitted": 7,
+          "ms": 44.924284999979136
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 133,
+          "emitted": 6,
+          "ms": 41.35855499998797
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 132,
+          "emitted": 5,
+          "ms": 40.7937080000238
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 131,
+          "emitted": 4,
+          "ms": 41.858580000052825
+        },
+        {
+          "request": "p0",
+          "n": 128,
+          "via": "stock",
+          "position": 384,
+          "emitted": null,
+          "ms": 36.441179999997075
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 1162.555551999958,
+      "end_ms": 1368.00515799996,
+      "arrivals": []
+    },
+    {
+      "step": 7,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 135,
+          "emitted": 8,
+          "ms": 42.591455999968275
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 134,
+          "emitted": 7,
+          "ms": 41.014013999983945
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 133,
+          "emitted": 6,
+          "ms": 45.087296000019705
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 132,
+          "emitted": 5,
+          "ms": 41.06230000002142
+        },
+        {
+          "request": "p0",
+          "n": 128,
+          "via": "stock",
+          "position": 512,
+          "emitted": null,
+          "ms": 36.915958000008686
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 1368.007706999947,
+      "end_ms": 1574.7413870000173,
+      "arrivals": []
+    },
+    {
+      "step": 8,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 136,
+          "emitted": 9,
+          "ms": 46.40448899999683
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 135,
+          "emitted": 8,
+          "ms": 49.90868300001239
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 134,
+          "emitted": 7,
+          "ms": 49.762712999950054
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 133,
+          "emitted": 6,
+          "ms": 41.074872999956824
+        },
+        {
+          "request": "p0",
+          "n": 128,
+          "via": "stock",
+          "position": 640,
+          "emitted": null,
+          "ms": 37.5570510000216
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 1574.7439519999489,
+      "end_ms": 1799.5204179999291,
+      "arrivals": []
+    },
+    {
+      "step": 9,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 137,
+          "emitted": 10,
+          "ms": 43.65785700008473
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 136,
+          "emitted": 9,
+          "ms": 41.01662799996575
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 135,
+          "emitted": 8,
+          "ms": 40.97916799992163
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 134,
+          "emitted": 7,
+          "ms": 40.34861900004216
+        },
+        {
+          "request": "p0",
+          "n": 128,
+          "via": "stock",
+          "position": 768,
+          "emitted": 1,
+          "ms": 39.54079599998295
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 1799.5228439999664,
+      "end_ms": 2005.127942999934,
+      "arrivals": []
+    },
+    {
+      "step": 10,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 138,
+          "emitted": 11,
+          "ms": 40.2327190000733
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 137,
+          "emitted": 10,
+          "ms": 39.83909299995503
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 136,
+          "emitted": 9,
+          "ms": 40.68862500002979
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 135,
+          "emitted": 8,
+          "ms": 41.571205000082045
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 769,
+          "emitted": 2,
+          "ms": 40.46918200003802
+        },
+        {
+          "request": "p1",
+          "n": 128,
+          "via": "stock",
+          "position": 128,
+          "emitted": null,
+          "ms": 43.67463100004443
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 2005.1304209999898,
+      "end_ms": 2251.6712299999426,
+      "arrivals": []
+    },
+    {
+      "step": 11,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 139,
+          "emitted": 12,
+          "ms": 43.12894299994241
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 138,
+          "emitted": 11,
+          "ms": 40.30846900002416
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 137,
+          "emitted": 10,
+          "ms": 40.54594499996256
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 136,
+          "emitted": 9,
+          "ms": 41.57018200010043
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 770,
+          "emitted": 3,
+          "ms": 43.89634599999681
+        },
+        {
+          "request": "p1",
+          "n": 128,
+          "via": "stock",
+          "position": 256,
+          "emitted": null,
+          "ms": 38.04274799995255
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 2251.6737909999165,
+      "end_ms": 2499.224325,
+      "arrivals": []
+    },
+    {
+      "step": 12,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 140,
+          "emitted": 13,
+          "ms": 43.1754239999691
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 139,
+          "emitted": 12,
+          "ms": 39.252757999975074
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 138,
+          "emitted": 11,
+          "ms": 40.24474300001657
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 137,
+          "emitted": 10,
+          "ms": 39.73909799992725
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 771,
+          "emitted": 4,
+          "ms": 48.85958299996673
+        },
+        {
+          "request": "p1",
+          "n": 128,
+          "via": "stock",
+          "position": 384,
+          "emitted": null,
+          "ms": 45.06515100001707
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 2499.2269099999476,
+      "end_ms": 2755.625992999967,
+      "arrivals": []
+    },
+    {
+      "step": 13,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 141,
+          "emitted": 14,
+          "ms": 43.58245499997793
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 140,
+          "emitted": 13,
+          "ms": 40.99576699991303
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 139,
+          "emitted": 12,
+          "ms": 41.601711999987856
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 138,
+          "emitted": 11,
+          "ms": 40.09451000001718
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 772,
+          "emitted": 5,
+          "ms": 41.454248999912124
+        },
+        {
+          "request": "p1",
+          "n": 128,
+          "via": "stock",
+          "position": 512,
+          "emitted": null,
+          "ms": 38.133287000050586
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 2755.6284249999408,
+      "end_ms": 3001.5532209999947,
+      "arrivals": []
+    },
+    {
+      "step": 14,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 142,
+          "emitted": 15,
+          "ms": 43.75474799996937
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 141,
+          "emitted": 14,
+          "ms": 40.331549000029554
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 140,
+          "emitted": 13,
+          "ms": 40.502398999933575
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 139,
+          "emitted": 12,
+          "ms": 41.449040000088644
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 773,
+          "emitted": 6,
+          "ms": 40.57180100005553
+        },
+        {
+          "request": "p1",
+          "n": 128,
+          "via": "stock",
+          "position": 640,
+          "emitted": null,
+          "ms": 37.31533799998488
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 3001.5559519999897,
+      "end_ms": 3245.5417119999765,
+      "arrivals": []
+    },
+    {
+      "step": 15,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 143,
+          "emitted": 16,
+          "ms": 42.66417300004832
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 142,
+          "emitted": 15,
+          "ms": 39.64673800010132
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 141,
+          "emitted": 14,
+          "ms": 39.422752000064065
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 140,
+          "emitted": 13,
+          "ms": 39.805262999948354
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 774,
+          "emitted": 7,
+          "ms": 39.90537200002109
+        },
+        {
+          "request": "p1",
+          "n": 128,
+          "via": "stock",
+          "position": 768,
+          "emitted": 1,
+          "ms": 46.61104100000557
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 3245.5441339999425,
+      "end_ms": 3493.658102999916,
+      "arrivals": []
+    },
+    {
+      "step": 16,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 144,
+          "emitted": 17,
+          "ms": 40.812262000031296
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 143,
+          "emitted": 16,
+          "ms": 39.77786799998739
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 142,
+          "emitted": 15,
+          "ms": 40.63538000002609
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 141,
+          "emitted": 14,
+          "ms": 40.47508000007838
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 775,
+          "emitted": 8,
+          "ms": 39.93450899997697
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 769,
+          "emitted": 2,
+          "ms": 48.520034000034684
+        },
+        {
+          "request": "p2",
+          "n": 128,
+          "via": "stock",
+          "position": 128,
+          "emitted": null,
+          "ms": 54.37836299995524
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 3493.6603429999877,
+      "end_ms": 3798.255289999929,
+      "arrivals": []
+    },
+    {
+      "step": 17,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 145,
+          "emitted": 18,
+          "ms": 43.63292900006854
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 144,
+          "emitted": 17,
+          "ms": 41.01563400001851
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 143,
+          "emitted": 16,
+          "ms": 40.97195600002124
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 142,
+          "emitted": 15,
+          "ms": 41.5953479999871
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 776,
+          "emitted": 9,
+          "ms": 40.64116200004264
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 770,
+          "emitted": 3,
+          "ms": 40.86349900001096
+        },
+        {
+          "request": "p2",
+          "n": 128,
+          "via": "stock",
+          "position": 256,
+          "emitted": null,
+          "ms": 36.99589299992567
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 3798.2579060000035,
+      "end_ms": 4084.0380270000196,
+      "arrivals": []
+    },
+    {
+      "step": 18,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 146,
+          "emitted": 19,
+          "ms": 43.11289100007798
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 145,
+          "emitted": 18,
+          "ms": 42.56723799994688
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 144,
+          "emitted": 17,
+          "ms": 40.22077199999785
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 143,
+          "emitted": 16,
+          "ms": 40.929849999997714
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 777,
+          "emitted": 10,
+          "ms": 40.18818200006535
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 771,
+          "emitted": 4,
+          "ms": 39.75874399998247
+        },
+        {
+          "request": "p2",
+          "n": 128,
+          "via": "stock",
+          "position": 384,
+          "emitted": null,
+          "ms": 36.35623900004248
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 4084.0407539999433,
+      "end_ms": 4367.255180000029,
+      "arrivals": []
+    },
+    {
+      "step": 19,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 147,
+          "emitted": 20,
+          "ms": 44.756666000012046
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 146,
+          "emitted": 19,
+          "ms": 49.990363000006255
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 145,
+          "emitted": 18,
+          "ms": 42.71184000003814
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 144,
+          "emitted": 17,
+          "ms": 41.00903799997013
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 778,
+          "emitted": 11,
+          "ms": 40.326516000050106
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 772,
+          "emitted": 5,
+          "ms": 41.03305000001001
+        },
+        {
+          "request": "p2",
+          "n": 128,
+          "via": "stock",
+          "position": 512,
+          "emitted": null,
+          "ms": 36.94976899998892
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 4367.257939999945,
+      "end_ms": 4664.098873999933,
+      "arrivals": []
+    },
+    {
+      "step": 20,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 148,
+          "emitted": 21,
+          "ms": 43.97797299998274
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 147,
+          "emitted": 20,
+          "ms": 44.349596999950336
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 146,
+          "emitted": 19,
+          "ms": 56.37422000006609
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 145,
+          "emitted": 18,
+          "ms": 42.447923999930026
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 779,
+          "emitted": 12,
+          "ms": 44.236139999952684
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 773,
+          "emitted": 6,
+          "ms": 41.52822700007164
+        },
+        {
+          "request": "p2",
+          "n": 128,
+          "via": "stock",
+          "position": 640,
+          "emitted": null,
+          "ms": 37.142943000048945
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 4664.10138599997,
+      "end_ms": 4974.228708999931,
+      "arrivals": []
+    },
+    {
+      "step": 21,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 149,
+          "emitted": 22,
+          "ms": 44.39386600006401
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 148,
+          "emitted": 21,
+          "ms": 40.40905199997269
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 147,
+          "emitted": 20,
+          "ms": 40.60254800003804
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 146,
+          "emitted": 19,
+          "ms": 41.04077500005587
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 780,
+          "emitted": 13,
+          "ms": 39.99827899997399
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 774,
+          "emitted": 7,
+          "ms": 40.23877999998149
+        },
+        {
+          "request": "p2",
+          "n": 128,
+          "via": "stock",
+          "position": 768,
+          "emitted": 1,
+          "ms": 38.6313120000068
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 4974.231421000013,
+      "end_ms": 5259.653944999968,
+      "arrivals": []
+    },
+    {
+      "step": 22,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 150,
+          "emitted": 23,
+          "ms": 40.829829000017526
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 149,
+          "emitted": 22,
+          "ms": 40.10044300002846
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 148,
+          "emitted": 21,
+          "ms": 39.812665999988894
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 147,
+          "emitted": 20,
+          "ms": 40.09353399999327
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 781,
+          "emitted": 14,
+          "ms": 46.87484500004757
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 775,
+          "emitted": 8,
+          "ms": 41.28684699992391
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 769,
+          "emitted": 2,
+          "ms": 40.36237299999357
+        },
+        {
+          "request": "p3",
+          "n": 128,
+          "via": "stock",
+          "position": 128,
+          "emitted": null,
+          "ms": 43.43350999999984
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 5259.65733299995,
+      "end_ms": 5592.529281999987,
+      "arrivals": []
+    },
+    {
+      "step": 23,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 151,
+          "emitted": 24,
+          "ms": 43.236802000024
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 150,
+          "emitted": 23,
+          "ms": 39.992553999923075
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 149,
+          "emitted": 22,
+          "ms": 39.877327999988665
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 148,
+          "emitted": 21,
+          "ms": 41.772344000037265
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 782,
+          "emitted": 15,
+          "ms": 40.21212500003912
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 776,
+          "emitted": 9,
+          "ms": 54.95072100006837
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 770,
+          "emitted": 3,
+          "ms": 41.035782999983894
+        },
+        {
+          "request": "p3",
+          "n": 128,
+          "via": "stock",
+          "position": 256,
+          "emitted": null,
+          "ms": 36.53710800006138
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 5592.531701999974,
+      "end_ms": 5930.2304699999695,
+      "arrivals": []
+    },
+    {
+      "step": 24,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 152,
+          "emitted": 25,
+          "ms": 44.34011900002588
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 151,
+          "emitted": 24,
+          "ms": 41.50881600003231
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 150,
+          "emitted": 23,
+          "ms": 41.11817099999371
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 149,
+          "emitted": 22,
+          "ms": 42.33972700001232
+        },
+        {
+          "request": "p0",
+          "n": 1,
+          "via": "stock",
+          "position": 783,
+          "emitted": 16,
+          "ms": 43.62530900004913
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 777,
+          "emitted": 10,
+          "ms": 42.270929999972395
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 771,
+          "emitted": 4,
+          "ms": 42.24143900000854
+        },
+        {
+          "request": "p3",
+          "n": 128,
+          "via": "stock",
+          "position": 384,
+          "emitted": null,
+          "ms": 36.97910000005322
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 4,
+      "start_ms": 5930.233123999983,
+      "end_ms": 6264.914090999923,
+      "arrivals": []
+    },
+    {
+      "step": 25,
+      "admitted": [
+        "p4"
+      ],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 153,
+          "emitted": 26,
+          "ms": 43.174342000043
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 152,
+          "emitted": 25,
+          "ms": 40.40776200008622
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 151,
+          "emitted": 24,
+          "ms": 41.32808500003193
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 150,
+          "emitted": 23,
+          "ms": 40.021937999995316
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 778,
+          "emitted": 11,
+          "ms": 45.63587899997401
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 772,
+          "emitted": 5,
+          "ms": 40.34279899997273
+        },
+        {
+          "request": "p3",
+          "n": 128,
+          "via": "stock",
+          "position": 512,
+          "emitted": null,
+          "ms": 36.839589000010164
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 3,
+      "start_ms": 6264.9170429999685,
+      "end_ms": 6552.835309999978,
+      "arrivals": []
+    },
+    {
+      "step": 26,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 154,
+          "emitted": 27,
+          "ms": 43.679774999986876
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 153,
+          "emitted": 26,
+          "ms": 41.30400799999734
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 152,
+          "emitted": 25,
+          "ms": 40.32836599992606
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 151,
+          "emitted": 24,
+          "ms": 40.64869500007262
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 779,
+          "emitted": 12,
+          "ms": 43.08557499996368
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 773,
+          "emitted": 6,
+          "ms": 40.098921999970116
+        },
+        {
+          "request": "p3",
+          "n": 128,
+          "via": "stock",
+          "position": 640,
+          "emitted": null,
+          "ms": 41.60479100005432
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 3,
+      "start_ms": 6552.838159999965,
+      "end_ms": 6843.663724999942,
+      "arrivals": []
+    },
+    {
+      "step": 27,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 155,
+          "emitted": 28,
+          "ms": 55.840115000023616
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 154,
+          "emitted": 27,
+          "ms": 41.4526009999463
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 153,
+          "emitted": 26,
+          "ms": 42.06193799996072
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 152,
+          "emitted": 25,
+          "ms": 41.65416600005756
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 780,
+          "emitted": 13,
+          "ms": 40.32009599995945
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 774,
+          "emitted": 7,
+          "ms": 40.2498140000489
+        },
+        {
+          "request": "p3",
+          "n": 128,
+          "via": "stock",
+          "position": 768,
+          "emitted": 1,
+          "ms": 39.632786999959535
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 3,
+      "start_ms": 6843.668245999993,
+      "end_ms": 7144.996782000021,
+      "arrivals": []
+    },
+    {
+      "step": 28,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 156,
+          "emitted": 29,
+          "ms": 41.006413999980396
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 155,
+          "emitted": 28,
+          "ms": 40.74077900008888
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 154,
+          "emitted": 27,
+          "ms": 41.194888999939394
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 153,
+          "emitted": 26,
+          "ms": 40.569870000013
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 781,
+          "emitted": 14,
+          "ms": 40.08247100000517
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 775,
+          "emitted": 8,
+          "ms": 39.905644999976175
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 769,
+          "emitted": 2,
+          "ms": 40.16218399999616
+        },
+        {
+          "request": "p4",
+          "n": 128,
+          "via": "stock",
+          "position": 128,
+          "emitted": null,
+          "ms": 49.755247999996755
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 3,
+      "start_ms": 7145.006009999975,
+      "end_ms": 7478.508894000015,
+      "arrivals": []
+    },
+    {
+      "step": 29,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 157,
+          "emitted": 30,
+          "ms": 42.65853699996569
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 156,
+          "emitted": 29,
+          "ms": 39.88175799997862
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 155,
+          "emitted": 28,
+          "ms": 41.027940999924795
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 154,
+          "emitted": 27,
+          "ms": 39.89756600003602
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 782,
+          "emitted": 15,
+          "ms": 40.284796000037204
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 776,
+          "emitted": 9,
+          "ms": 40.767843000026005
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 770,
+          "emitted": 3,
+          "ms": 42.41978699997162
+        },
+        {
+          "request": "p4",
+          "n": 128,
+          "via": "stock",
+          "position": 256,
+          "emitted": null,
+          "ms": 36.39361099999405
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 3,
+      "start_ms": 7478.511189999949,
+      "end_ms": 7801.907486999994,
+      "arrivals": []
+    },
+    {
+      "step": 30,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 158,
+          "emitted": 31,
+          "ms": 43.17844700005935
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 157,
+          "emitted": 30,
+          "ms": 48.51742699997885
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 156,
+          "emitted": 29,
+          "ms": 46.8258659999492
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 155,
+          "emitted": 28,
+          "ms": 40.21514700002626
+        },
+        {
+          "request": "p1",
+          "n": 1,
+          "via": "stock",
+          "position": 783,
+          "emitted": 16,
+          "ms": 40.54178600006253
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 777,
+          "emitted": 10,
+          "ms": 40.27914400001009
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 771,
+          "emitted": 4,
+          "ms": 40.01153400008661
+        },
+        {
+          "request": "p4",
+          "n": 128,
+          "via": "stock",
+          "position": 384,
+          "emitted": null,
+          "ms": 36.27520800000639
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 3,
+      "start_ms": 7801.909928999976,
+      "end_ms": 8137.9244479999215,
+      "arrivals": []
+    },
+    {
+      "step": 31,
+      "admitted": [
+        "p5"
+      ],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 159,
+          "emitted": 32,
+          "ms": 43.318819000091935
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 158,
+          "emitted": 31,
+          "ms": 41.241992999971444
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 157,
+          "emitted": 30,
+          "ms": 40.55969199998799
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 156,
+          "emitted": 29,
+          "ms": 40.07844400007343
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 778,
+          "emitted": 11,
+          "ms": 39.82099699999253
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 772,
+          "emitted": 5,
+          "ms": 40.199177999966196
+        },
+        {
+          "request": "p4",
+          "n": 128,
+          "via": "stock",
+          "position": 512,
+          "emitted": null,
+          "ms": 35.782729999937146
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 2,
+      "start_ms": 8137.926881999988,
+      "end_ms": 8419.064033999915,
+      "arrivals": []
+    },
+    {
+      "step": 32,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 160,
+          "emitted": 33,
+          "ms": 48.135328999933336
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 159,
+          "emitted": 32,
+          "ms": 41.380504999892764
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 158,
+          "emitted": 31,
+          "ms": 40.53817199996956
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 157,
+          "emitted": 30,
+          "ms": 40.205667999998695
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 779,
+          "emitted": 12,
+          "ms": 41.681539000023804
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 773,
+          "emitted": 6,
+          "ms": 41.29493100003856
+        },
+        {
+          "request": "p4",
+          "n": 128,
+          "via": "stock",
+          "position": 640,
+          "emitted": null,
+          "ms": 36.35795699995015
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 2,
+      "start_ms": 8419.066927000018,
+      "end_ms": 8708.725010999955,
+      "arrivals": []
+    },
+    {
+      "step": 33,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 161,
+          "emitted": 34,
+          "ms": 43.840914000043085
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 160,
+          "emitted": 33,
+          "ms": 42.96076899993295
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 159,
+          "emitted": 32,
+          "ms": 40.709433999950306
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 158,
+          "emitted": 31,
+          "ms": 41.60786199997801
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 780,
+          "emitted": 13,
+          "ms": 46.93930099995214
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 774,
+          "emitted": 7,
+          "ms": 48.22499399995195
+        },
+        {
+          "request": "p4",
+          "n": 128,
+          "via": "stock",
+          "position": 768,
+          "emitted": 1,
+          "ms": 40.762733000065055
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 2,
+      "start_ms": 8708.727869999962,
+      "end_ms": 9013.84012099993,
+      "arrivals": []
+    },
+    {
+      "step": 34,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 162,
+          "emitted": 35,
+          "ms": 40.854950000039025
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 161,
+          "emitted": 34,
+          "ms": 41.42369199996665
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 160,
+          "emitted": 33,
+          "ms": 41.9452739999997
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 159,
+          "emitted": 32,
+          "ms": 41.82608300004631
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 781,
+          "emitted": 14,
+          "ms": 40.86195100001078
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 775,
+          "emitted": 8,
+          "ms": 41.346380000049976
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 769,
+          "emitted": 2,
+          "ms": 40.73760300002505
+        },
+        {
+          "request": "p5",
+          "n": 128,
+          "via": "stock",
+          "position": 128,
+          "emitted": null,
+          "ms": 44.314708999991126
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 2,
+      "start_ms": 9013.84250000001,
+      "end_ms": 9347.218755999962,
+      "arrivals": []
+    },
+    {
+      "step": 35,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 163,
+          "emitted": 36,
+          "ms": 43.14784099994995
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 162,
+          "emitted": 35,
+          "ms": 40.47050700000909
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 161,
+          "emitted": 34,
+          "ms": 46.06051599989769
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 160,
+          "emitted": 33,
+          "ms": 40.736042000048656
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 782,
+          "emitted": 15,
+          "ms": 40.141392000009546
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 776,
+          "emitted": 9,
+          "ms": 40.248963999943044
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 770,
+          "emitted": 3,
+          "ms": 40.71386900000107
+        },
+        {
+          "request": "p5",
+          "n": 128,
+          "via": "stock",
+          "position": 256,
+          "emitted": null,
+          "ms": 35.853021999969314
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 2,
+      "start_ms": 9347.221315999945,
+      "end_ms": 9674.656636000009,
+      "arrivals": []
+    },
+    {
+      "step": 36,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 164,
+          "emitted": 37,
+          "ms": 43.08851300004335
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 163,
+          "emitted": 36,
+          "ms": 40.61781799998698
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 162,
+          "emitted": 35,
+          "ms": 41.790808000087054
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 161,
+          "emitted": 34,
+          "ms": 39.88991200003511
+        },
+        {
+          "request": "p2",
+          "n": 1,
+          "via": "stock",
+          "position": 783,
+          "emitted": 16,
+          "ms": 40.57084399994437
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 777,
+          "emitted": 10,
+          "ms": 40.17805800003771
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 771,
+          "emitted": 4,
+          "ms": 49.546270999940134
+        },
+        {
+          "request": "p5",
+          "n": 128,
+          "via": "stock",
+          "position": 384,
+          "emitted": null,
+          "ms": 41.45487599998887
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 2,
+      "start_ms": 9674.659195000004,
+      "end_ms": 10012.045309999961,
+      "arrivals": []
+    },
+    {
+      "step": 37,
+      "admitted": [
+        "p6"
+      ],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 165,
+          "emitted": 38,
+          "ms": 42.789637000055336
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 164,
+          "emitted": 37,
+          "ms": 39.784347000022535
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 163,
+          "emitted": 36,
+          "ms": 41.35783899994294
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 162,
+          "emitted": 35,
+          "ms": 42.373739000026944
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 778,
+          "emitted": 11,
+          "ms": 39.662625999994816
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 772,
+          "emitted": 5,
+          "ms": 41.026012000088485
+        },
+        {
+          "request": "p5",
+          "n": 128,
+          "via": "stock",
+          "position": 512,
+          "emitted": null,
+          "ms": 36.374451000028785
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 1,
+      "start_ms": 10012.048413999992,
+      "end_ms": 10295.538448999992,
+      "arrivals": []
+    },
+    {
+      "step": 38,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 166,
+          "emitted": 39,
+          "ms": 43.48884000000908
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 165,
+          "emitted": 38,
+          "ms": 41.457770999954846
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 164,
+          "emitted": 37,
+          "ms": 41.08704200007196
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 163,
+          "emitted": 36,
+          "ms": 45.89449600007356
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 779,
+          "emitted": 12,
+          "ms": 40.69537800000944
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 773,
+          "emitted": 6,
+          "ms": 40.92434599999706
+        },
+        {
+          "request": "p5",
+          "n": 128,
+          "via": "stock",
+          "position": 640,
+          "emitted": null,
+          "ms": 36.349198000038996
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 1,
+      "start_ms": 10295.540916999926,
+      "end_ms": 10585.509602999991,
+      "arrivals": []
+    },
+    {
+      "step": 39,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 167,
+          "emitted": 40,
+          "ms": 42.98592899999676
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 166,
+          "emitted": 39,
+          "ms": 41.28113800004485
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 165,
+          "emitted": 38,
+          "ms": 40.25621499999943
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 164,
+          "emitted": 37,
+          "ms": 39.23243399992771
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 780,
+          "emitted": 13,
+          "ms": 41.58194700005424
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 774,
+          "emitted": 7,
+          "ms": 39.90861199997653
+        },
+        {
+          "request": "p5",
+          "n": 128,
+          "via": "stock",
+          "position": 768,
+          "emitted": 1,
+          "ms": 39.49776299998575
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 1,
+      "start_ms": 10585.511862999965,
+      "end_ms": 10870.316810999953,
+      "arrivals": []
+    },
+    {
+      "step": 40,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 168,
+          "emitted": 41,
+          "ms": 40.56402000003345
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 167,
+          "emitted": 40,
+          "ms": 40.947887000015726
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 166,
+          "emitted": 39,
+          "ms": 48.62657900002887
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 165,
+          "emitted": 38,
+          "ms": 48.368385999992825
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 781,
+          "emitted": 14,
+          "ms": 42.02403199997207
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 775,
+          "emitted": 8,
+          "ms": 75.17763700002433
+        },
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 769,
+          "emitted": 2,
+          "ms": 70.04266299998108
+        },
+        {
+          "request": "p6",
+          "n": 128,
+          "via": "stock",
+          "position": 128,
+          "emitted": null,
+          "ms": 67.03337900000861
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 1,
+      "start_ms": 10870.319322999989,
+      "end_ms": 11303.19090799992,
+      "arrivals": []
+    },
+    {
+      "step": 41,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 169,
+          "emitted": 42,
+          "ms": 57.93231400002696
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 168,
+          "emitted": 41,
+          "ms": 53.83989400002065
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 167,
+          "emitted": 40,
+          "ms": 52.63853199994628
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 166,
+          "emitted": 39,
+          "ms": 57.467851999945196
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 782,
+          "emitted": 15,
+          "ms": 49.76978699994561
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 776,
+          "emitted": 9,
+          "ms": 50.41122299996914
+        },
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 770,
+          "emitted": 3,
+          "ms": 52.914339000039945
+        },
+        {
+          "request": "p6",
+          "n": 128,
+          "via": "stock",
+          "position": 256,
+          "emitted": null,
+          "ms": 45.8591180000667
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 1,
+      "start_ms": 11303.194323999945,
+      "end_ms": 11724.123356999939,
+      "arrivals": []
+    },
+    {
+      "step": 42,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 170,
+          "emitted": 43,
+          "ms": 55.51087100002405
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 169,
+          "emitted": 42,
+          "ms": 50.668911999991906
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 168,
+          "emitted": 41,
+          "ms": 50.7204030000139
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 167,
+          "emitted": 40,
+          "ms": 50.24149899998065
+        },
+        {
+          "request": "p3",
+          "n": 1,
+          "via": "stock",
+          "position": 783,
+          "emitted": 16,
+          "ms": 51.04136299996753
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 777,
+          "emitted": 10,
+          "ms": 56.803542000011475
+        },
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 771,
+          "emitted": 4,
+          "ms": 56.73096999998961
+        },
+        {
+          "request": "p6",
+          "n": 128,
+          "via": "stock",
+          "position": 384,
+          "emitted": null,
+          "ms": 46.66133599994282
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 1,
+      "start_ms": 11724.12770599999,
+      "end_ms": 12142.744741000002,
+      "arrivals": []
+    },
+    {
+      "step": 43,
+      "admitted": [
+        "p7"
+      ],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 171,
+          "emitted": 44,
+          "ms": 54.802872000095704
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 170,
+          "emitted": 43,
+          "ms": 54.897668999956295
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 169,
+          "emitted": 42,
+          "ms": 49.60430099993118
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 168,
+          "emitted": 41,
+          "ms": 48.672409000005246
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 778,
+          "emitted": 11,
+          "ms": 49.50892100009696
+        },
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 772,
+          "emitted": 5,
+          "ms": 50.248288000034336
+        },
+        {
+          "request": "p6",
+          "n": 128,
+          "via": "stock",
+          "position": 512,
+          "emitted": null,
+          "ms": 47.79912800006514
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 0,
+      "start_ms": 12142.748197999936,
+      "end_ms": 12498.43095999995,
+      "arrivals": []
+    },
+    {
+      "step": 44,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 172,
+          "emitted": 45,
+          "ms": 51.996508000001995
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 171,
+          "emitted": 44,
+          "ms": 49.433461000035095
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 170,
+          "emitted": 43,
+          "ms": 49.552892000065185
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 169,
+          "emitted": 42,
+          "ms": 49.96819799998775
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 779,
+          "emitted": 12,
+          "ms": 49.73440700007359
+        },
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 773,
+          "emitted": 6,
+          "ms": 52.43053300000611
+        },
+        {
+          "request": "p6",
+          "n": 128,
+          "via": "stock",
+          "position": 640,
+          "emitted": null,
+          "ms": 45.305083000016566
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 0,
+      "start_ms": 12498.434135000025,
+      "end_ms": 12846.932228000014,
+      "arrivals": []
+    },
+    {
+      "step": 45,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 173,
+          "emitted": 46,
+          "ms": 61.15126500003498
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 172,
+          "emitted": 45,
+          "ms": 52.409280999995644
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 171,
+          "emitted": 44,
+          "ms": 50.09128399990459
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 170,
+          "emitted": 43,
+          "ms": 50.03146400008518
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 780,
+          "emitted": 13,
+          "ms": 52.79823800003669
+        },
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 774,
+          "emitted": 7,
+          "ms": 55.76675100007833
+        },
+        {
+          "request": "p6",
+          "n": 128,
+          "via": "stock",
+          "position": 768,
+          "emitted": 1,
+          "ms": 54.017421000025934
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 0,
+      "start_ms": 12846.935995999957,
+      "end_ms": 13223.304392999922,
+      "arrivals": []
+    },
+    {
+      "step": 46,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 174,
+          "emitted": 47,
+          "ms": 50.65886199997749
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 173,
+          "emitted": 46,
+          "ms": 59.22116800002186
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 172,
+          "emitted": 45,
+          "ms": 57.509408999976586
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 171,
+          "emitted": 44,
+          "ms": 59.38999500006048
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 781,
+          "emitted": 14,
+          "ms": 62.6191999999719
+        },
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 775,
+          "emitted": 8,
+          "ms": 53.61975299990718
+        },
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 769,
+          "emitted": 2,
+          "ms": 53.57688900005542
+        },
+        {
+          "request": "p7",
+          "n": 128,
+          "via": "stock",
+          "position": 128,
+          "emitted": null,
+          "ms": 55.13440400000036
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 0,
+      "start_ms": 13223.30745599993,
+      "end_ms": 13675.126319000014,
+      "arrivals": []
+    },
+    {
+      "step": 47,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s0",
+          "n": 1,
+          "via": "stock",
+          "position": 175,
+          "emitted": 48,
+          "ms": 58.77617199996621
+        },
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 174,
+          "emitted": 47,
+          "ms": 63.56261199994151
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 173,
+          "emitted": 46,
+          "ms": 62.14422699997613
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 172,
+          "emitted": 45,
+          "ms": 66.07366799994452
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 782,
+          "emitted": 15,
+          "ms": 66.84264400007578
+        },
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 776,
+          "emitted": 9,
+          "ms": 65.12098600001082
+        },
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 770,
+          "emitted": 3,
+          "ms": 48.5085859999117
+        },
+        {
+          "request": "p7",
+          "n": 128,
+          "via": "stock",
+          "position": 256,
+          "emitted": null,
+          "ms": 36.92673799992008
+        }
+      ],
+      "action": "one",
+      "active": 8,
+      "queued": 0,
+      "start_ms": 13675.12946399995,
+      "end_ms": 14143.31446999995,
+      "arrivals": []
+    },
+    {
+      "step": 48,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s1",
+          "n": 1,
+          "via": "stock",
+          "position": 175,
+          "emitted": 48,
+          "ms": 44.74552200008475
+        },
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 174,
+          "emitted": 47,
+          "ms": 55.40074399993955
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 173,
+          "emitted": 46,
+          "ms": 40.371651999976166
+        },
+        {
+          "request": "p4",
+          "n": 1,
+          "via": "stock",
+          "position": 783,
+          "emitted": 16,
+          "ms": 41.48228199994719
+        },
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 777,
+          "emitted": 10,
+          "ms": 47.644622000007075
+        },
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 771,
+          "emitted": 4,
+          "ms": 41.35944700010441
+        },
+        {
+          "request": "p7",
+          "n": 128,
+          "via": "stock",
+          "position": 384,
+          "emitted": null,
+          "ms": 38.593092000041906
+        }
+      ],
+      "action": "one",
+      "active": 7,
+      "queued": 0,
+      "start_ms": 14143.317199999956,
+      "end_ms": 14453.254895999977,
+      "arrivals": []
+    },
+    {
+      "step": 49,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s2",
+          "n": 1,
+          "via": "stock",
+          "position": 175,
+          "emitted": 48,
+          "ms": 42.75124700006927
+        },
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 174,
+          "emitted": 47,
+          "ms": 40.9639839999727
+        },
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 778,
+          "emitted": 11,
+          "ms": 40.04826799996408
+        },
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 772,
+          "emitted": 5,
+          "ms": 41.556834999937564
+        },
+        {
+          "request": "p7",
+          "n": 128,
+          "via": "stock",
+          "position": 512,
+          "emitted": null,
+          "ms": 36.20231600007173
+        }
+      ],
+      "action": "one",
+      "active": 5,
+      "queued": 0,
+      "start_ms": 14453.258086000005,
+      "end_ms": 14655.02233999996,
+      "arrivals": []
+    },
+    {
+      "step": 50,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "s3",
+          "n": 1,
+          "via": "stock",
+          "position": 175,
+          "emitted": 48,
+          "ms": 41.840883999952894
+        },
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 779,
+          "emitted": 12,
+          "ms": 40.19614999992882
+        },
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 773,
+          "emitted": 6,
+          "ms": 40.35138300002927
+        },
+        {
+          "request": "p7",
+          "n": 128,
+          "via": "stock",
+          "position": 640,
+          "emitted": null,
+          "ms": 37.89394400007495
+        }
+      ],
+      "action": "one",
+      "active": 4,
+      "queued": 0,
+      "start_ms": 14655.025416999933,
+      "end_ms": 14815.50696499994,
+      "arrivals": []
+    },
+    {
+      "step": 51,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 780,
+          "emitted": 13,
+          "ms": 43.5495000000401
+        },
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 774,
+          "emitted": 7,
+          "ms": 41.00022500006162
+        },
+        {
+          "request": "p7",
+          "n": 128,
+          "via": "stock",
+          "position": 768,
+          "emitted": 1,
+          "ms": 40.80535200000668
+        }
+      ],
+      "action": "one",
+      "active": 3,
+      "queued": 0,
+      "start_ms": 14815.509507000002,
+      "end_ms": 14940.922457999932,
+      "arrivals": []
+    },
+    {
+      "step": 52,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 781,
+          "emitted": 14,
+          "ms": 41.90443200002392
+        },
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 775,
+          "emitted": 8,
+          "ms": 41.51379999996152
+        },
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 769,
+          "emitted": 2,
+          "ms": 40.70691100002932
+        }
+      ],
+      "action": "decode",
+      "active": 3,
+      "queued": 0,
+      "start_ms": 14940.92532000002,
+      "end_ms": 15065.17759999997,
+      "arrivals": []
+    },
+    {
+      "step": 53,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 782,
+          "emitted": 15,
+          "ms": 40.82356499998241
+        },
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 776,
+          "emitted": 9,
+          "ms": 39.97001300001557
+        },
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 770,
+          "emitted": 3,
+          "ms": 41.6438830000061
+        }
+      ],
+      "action": "decode",
+      "active": 3,
+      "queued": 0,
+      "start_ms": 15065.180080999995,
+      "end_ms": 15187.672470999929,
+      "arrivals": []
+    },
+    {
+      "step": 54,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p5",
+          "n": 1,
+          "via": "stock",
+          "position": 783,
+          "emitted": 16,
+          "ms": 40.66113199996835
+        },
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 777,
+          "emitted": 10,
+          "ms": 56.61689800001568
+        },
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 771,
+          "emitted": 4,
+          "ms": 40.5553120000377
+        }
+      ],
+      "action": "decode",
+      "active": 3,
+      "queued": 0,
+      "start_ms": 15187.674677000017,
+      "end_ms": 15325.682683999958,
+      "arrivals": []
+    },
+    {
+      "step": 55,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 778,
+          "emitted": 11,
+          "ms": 40.6888950000166
+        },
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 772,
+          "emitted": 5,
+          "ms": 39.92263899999671
+        }
+      ],
+      "action": "decode",
+      "active": 2,
+      "queued": 0,
+      "start_ms": 15325.685186999977,
+      "end_ms": 15406.351488999917,
+      "arrivals": []
+    },
+    {
+      "step": 56,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 779,
+          "emitted": 12,
+          "ms": 39.73783200001435
+        },
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 773,
+          "emitted": 6,
+          "ms": 47.807232999957705
+        }
+      ],
+      "action": "decode",
+      "active": 2,
+      "queued": 0,
+      "start_ms": 15406.353901999977,
+      "end_ms": 15493.973750999998,
+      "arrivals": []
+    },
+    {
+      "step": 57,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 780,
+          "emitted": 13,
+          "ms": 43.42353300000923
+        },
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 774,
+          "emitted": 7,
+          "ms": 41.51580399991417
+        }
+      ],
+      "action": "decode",
+      "active": 2,
+      "queued": 0,
+      "start_ms": 15493.977158999996,
+      "end_ms": 15578.979671999947,
+      "arrivals": []
+    },
+    {
+      "step": 58,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 781,
+          "emitted": 14,
+          "ms": 41.398489000016525
+        },
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 775,
+          "emitted": 8,
+          "ms": 41.19677300002422
+        }
+      ],
+      "action": "decode",
+      "active": 2,
+      "queued": 0,
+      "start_ms": 15578.98180999996,
+      "end_ms": 15661.627707999969,
+      "arrivals": []
+    },
+    {
+      "step": 59,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 782,
+          "emitted": 15,
+          "ms": 40.0572400000101
+        },
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 776,
+          "emitted": 9,
+          "ms": 40.19053000001804
+        }
+      ],
+      "action": "decode",
+      "active": 2,
+      "queued": 0,
+      "start_ms": 15661.630455000022,
+      "end_ms": 15741.928583999994,
+      "arrivals": []
+    },
+    {
+      "step": 60,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p6",
+          "n": 1,
+          "via": "stock",
+          "position": 783,
+          "emitted": 16,
+          "ms": 41.026635999969585
+        },
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 777,
+          "emitted": 10,
+          "ms": 42.420474000095965
+        }
+      ],
+      "action": "decode",
+      "active": 2,
+      "queued": 0,
+      "start_ms": 15741.931508999984,
+      "end_ms": 15825.580707999961,
+      "arrivals": []
+    },
+    {
+      "step": 61,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 778,
+          "emitted": 11,
+          "ms": 41.08573999997134
+        }
+      ],
+      "action": "decode",
+      "active": 1,
+      "queued": 0,
+      "start_ms": 15825.58333499992,
+      "end_ms": 15866.729497999928,
+      "arrivals": []
+    },
+    {
+      "step": 62,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 779,
+          "emitted": 12,
+          "ms": 40.60469500007002
+        }
+      ],
+      "action": "decode",
+      "active": 1,
+      "queued": 0,
+      "start_ms": 15866.732219000027,
+      "end_ms": 15907.38747699993,
+      "arrivals": []
+    },
+    {
+      "step": 63,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 780,
+          "emitted": 13,
+          "ms": 40.910256999950434
+        }
+      ],
+      "action": "decode",
+      "active": 1,
+      "queued": 0,
+      "start_ms": 15907.389708999972,
+      "end_ms": 15948.351712999965,
+      "arrivals": []
+    },
+    {
+      "step": 64,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 781,
+          "emitted": 14,
+          "ms": 41.60362400000395
+        }
+      ],
+      "action": "decode",
+      "active": 1,
+      "queued": 0,
+      "start_ms": 15948.353822999934,
+      "end_ms": 15990.026194999928,
+      "arrivals": []
+    },
+    {
+      "step": 65,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 782,
+          "emitted": 15,
+          "ms": 40.92687700006081
+        }
+      ],
+      "action": "decode",
+      "active": 1,
+      "queued": 0,
+      "start_ms": 15990.02838299998,
+      "end_ms": 16031.010402999982,
+      "arrivals": []
+    },
+    {
+      "step": 66,
+      "admitted": [],
+      "calls": [
+        {
+          "request": "p7",
+          "n": 1,
+          "via": "stock",
+          "position": 783,
+          "emitted": 16,
+          "ms": 42.216685999960646
+        }
+      ],
+      "action": "decode",
+      "active": 1,
+      "queued": 0,
+      "start_ms": 16031.012652999947,
+      "end_ms": 16073.37999799995,
+      "arrivals": []
+    }
+  ]
+}
