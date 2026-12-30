@@ -1,6 +1,6 @@
 # First T4 run — where batching pays
 
-[Figure](mlp-t4-findings.png) · [Run environment](mlp-t4-quick/results/environment.json) · [Per-trial data](mlp-t4-quick/results/trials.csv) · [Full timestamps](mlp-t4-quick/results/rounds.json)
+[Notebook](../mlp_t4_lab.ipynb) · [Output files](#notebook-outputs)
 
 **Decision.** Keep native four-way decoding as the performance control. Test it on unequal histories before investing in a custom MLP kernel. The best next comparison for the MLP idea is to preserve batched decode attention, then change only whether the prefill joins the MLP.
 
@@ -23,8 +23,6 @@ The grouped and joint paths ran attention and final projections separately per r
 
 ## Mechanism and the 128-row boundary
 
-[Layer comparisons](mlp-t4-quick/results/layer-comparisons.csv) · [Raw block samples](mlp-t4-quick/results/mlp-samples.csv)
-
 Median across layers 0, 13 and 27 of the layer medians, in microseconds. Serial treats every decode row separately. Grouped packs decode, then runs prefill separately. Joint packs everything.
 
 | Ready rows | Serial | Grouped | Joint |
@@ -40,8 +38,6 @@ For 128+4 the measured saving of joint over grouped was about 119 µs per sample
 
 ## Numerical fidelity
 
-[Reference IDs](mlp-t4-quick/results/reference.json) · [Same-prefix checks](mlp-t4-quick/results/logit-checks.csv) · [Layer output differences](mlp-t4-quick/results/mlp-differences.csv)
-
 All 18 trials matched initial tokens and each of the 25 subsequent reference IDs (24 decode positions and one final prefill result). The trials repeat the same inputs. For identical reference prefixes, the manual serial control reproduced every logit. Grouped changed 79.95% of logit entries and joint changed 83.16%, with maximum absolute changes of 0.03125 and 0.03515625. The two smallest-margin positions did not satisfy the sufficient margin > 2 × maximum absolute error check for joint. No winner flipped. The diagnostic did not record full Batch4 logits. No conclusion about its logit drift follows from the other policies.
 
 ## Next controlled experiment
@@ -50,3 +46,20 @@ All 18 trials matched initial tokens and each of the 25 subsequent reference IDs
 2. Keep the decode attention call batched in both arms. Keep prefill attention, output projections, masks and cache updates identical. Compare separate versus joined MLPs. Include a manual batched control against native Batch4 to expose overhead from the custom loop.
 3. Probe total MLP rows 120–136 by projection, recording both timing and numerical error. Compare 128+4 with 124+4 and evenly distributed seven-chunk alternatives at fixed total prompt work. Avoid changing both the schedule and batch composition in the same ablation.
 4. Before interpreting a score, replay both complete public workloads with scheduled arrivals, first-token timing, immediate callbacks, fresh state and guard checks. The quick run has no Burst, TTFT or makespan guard evidence.
+
+## Notebook outputs
+
+Run the linked notebook to generate the export. The paths below are inside the ZIP. The repository contains the notebook source. The exported data and separate audit scripts were kept outside GitHub.
+
+[mlp_t4_lab.ipynb](../mlp_t4_lab.ipynb) → `mlp-t4-quick.zip`
+
+| Measurement | File in the export |
+|---|---|
+| Layer comparisons | `results/layer-comparisons.csv` |
+| Raw block samples | `results/mlp-samples.csv` |
+| Reference IDs | `results/reference.json` |
+| Same-prefix checks | `results/logit-checks.csv` |
+| Layer output differences | `results/mlp-differences.csv` |
+| Run environment | `results/environment.json` |
+| Per-trial data | `results/trials.csv` |
+| Full timestamps | `results/rounds.json` |

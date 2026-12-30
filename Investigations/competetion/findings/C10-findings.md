@@ -1,6 +1,6 @@
 # C10 · Preparing the KV history once clears 2× decode at 768 tokens
 
-[Notebook](../../C10_exact_attention.ipynb) · [Audit](C10_audit.py) · [Long cases](C10-long.csv) · [Paired runs](C10-paired.csv) · [Profiler](C10-profile.csv) · [Traffic](C10-traffic.csv) · [Archive results](C10_exact_attention/results/)
+[Notebook](../C10_exact_attention.ipynb) · [Output files](#notebook-outputs)
 
 **Keep Expanded as the leading exact decode candidate.** It beat stock by more than 2× in all 20 long-prompt decode runs, including cache migration. The five case medians ranged from 2.155× to 2.379×. The stricter goal of exceeding 2× from prompt arrival through completion passed on three of five cases. The two misses need another 45.44 ms and 8.40 ms per request.
 
@@ -33,9 +33,9 @@ The speedup still depends on the baseline. The two 32-output prompts took **795.
 
 ## Where the 3.04 → 6.87 ms increase came from
 
-C9's combined bypass removed rotary application, concatenation and native SDPA simultaneously. [C10's paired interventions](C10_exact_attention/results/effects.csv) reproduced a combined 6.31 ms saving at 768 prior positions. SDPA alone saved 5.01 ms, positive in all nine blocks. Concatenation alone saved 0.47 ms, positive in six of nine and within the 1.39 ms maximum duplicate-control difference. The experiment cannot resolve a precise small effect for concatenation.
+C9's combined bypass removed rotary application, concatenation and native SDPA simultaneously. [C10's paired interventions](#notebook-outputs) reproduced a combined 6.31 ms saving at 768 prior positions. SDPA alone saved 5.01 ms, positive in all nine blocks. Concatenation alone saved 0.47 ms, positive in six of nine and within the 1.39 ms maximum duplicate-control difference. The experiment cannot resolve a precise small effect for concatenation.
 
-The full frozen graph grew by 3.90 ms from 47 to 768 positions. With concatenation omitted it still grew by 3.63 ms. With SDPA omitted the increase was only 0.58 ms. Those are changes between site medians, distinct from the paired interventions above. The [attention-only experiment](C10_exact_attention/results/levels.csv) then separated the repeated operand preparation from the products.
+The full frozen graph grew by 3.90 ms from 47 to 768 positions. With concatenation omitted it still grew by 3.63 ms. With SDPA omitted the increase was only 0.58 ms. Those are changes between site medians, distinct from the paired interventions above. The [attention-only experiment](#notebook-outputs) then separated the repeated operand preparation from the products.
 
 | Across 28 attention layers | 47 past | 768 past | Growth |
 |---|---:|---:|---:|
@@ -45,13 +45,13 @@ The full frozen graph grew by 3.90 ms from 47 to 768 positions. With concatenati
 | Also supply expanded K/V | 1.17 ms | 3.41 ms | 2.24 ms |
 | Also supply scaled K | 0.97 ms | 2.07 ms | 1.10 ms |
 
-Within the explicit reconstruction, providing the prepared operands removed **2.73 of 3.83 ms of growth**, about 71%. At 768, the incremental paired median savings from supplying cast, expanded and scaled operands were 0.45, 1.51 and 1.30 ms respectively. Each won 9/9 paired blocks. These are cumulative bypasses with saved answers and separate medians. They cannot price a live implementation by simple addition. The [raw stages](C10_exact_attention/results/stages.csv) and [growth](C10_exact_attention/results/growth.csv) retain the controls.
+Within the explicit reconstruction, providing the prepared operands removed **2.73 of 3.83 ms of growth**, about 71%. At 768, the incremental paired median savings from supplying cast, expanded and scaled operands were 0.45, 1.51 and 1.30 ms respectively. Each won 9/9 paired blocks. These are cumulative bypasses with saved answers and separate medians. They cannot price a live implementation by simple addition. The [raw stages](#notebook-outputs) and [growth](#notebook-outputs) retain the controls.
 
 **Why Expanded works.** The normal math path repeatedly converts historical half-precision K and V to float, presents two KV heads as twelve heads and scales K. Expanded does that work once on migration and prepares only the incoming position thereafter. It spends more storage to avoid rematerializing previous rows. Each step still reads the active history, forms attention scores and computes the weighted sum. Expanded also changes graph staging and the softmax call. The end-to-end improvement includes all these changes.
 
 ## Do the traces support this explanation?
 
-The independent [kernel reconstruction](C10-profile.csv) measures one profiled decode per route and length. At 768, the sum for KV joining, casting, expansion and scaling was 2.889 ms in Pieces. Preparing and writing the incoming row took 0.327 ms in Expanded. The two score/value products changed very little, from 1.167 to 1.147 ms. In the [Pieces stage breakdown](C10-kernel_stages.csv), head expansion grew from 0.224 to 1.222 ms and scaling from 0.066 to 1.125 ms between 128 and 768. Those profiled kernels are diagnostic. Clean timings determine speedup.
+The independent kernel reconstruction measures one profiled decode per route and length. At 768, the sum for KV joining, casting, expansion and scaling was 2.889 ms in Pieces. Preparing and writing the incoming row took 0.327 ms in Expanded. The two score/value products changed very little, from 1.167 to 1.147 ms. In the Pieces stage breakdown, head expansion grew from 0.224 to 1.222 ms and scaling from 0.066 to 1.125 ms between 128 and 768. Those profiled kernels are diagnostic. Clean timings determine speedup.
 
 | Prior positions | Route | DRAM read | DRAM written | Total traffic | Direct launches + graph launches |
 |---:|---|---:|---:|---:|---:|
@@ -60,13 +60,13 @@ The independent [kernel reconstruction](C10-profile.csv) measures one profiled d
 | 768 | Pieces | 4,452 MB | 538.0 MB | 4,990 MB | 505 + 29 |
 | 768 | Expanded | 4,305 MB | 10.2 MB | 4,315 MB | 141 + 29 |
 
-At 768 this is **98.1% fewer DRAM write bytes and 13.5% less total traffic**. Reads fell by 3.3%. At 128, reads actually rose. The four [Nsight ranges](C10-traffic.csv) exclude migration and have uncontrolled clocks and caches. This result does not measure per-kernel DRAM or establish savings at every position.
+At 768 this is **98.1% fewer DRAM write bytes and 13.5% less total traffic**. Reads fell by 3.3%. At 128, reads actually rose. The four Nsight ranges exclude migration and have uncontrolled clocks and caches. This result does not measure per-kernel DRAM or establish savings at every position.
 
 ## Numerical evidence and its limits
 
 - All 112 timed trajectories matched all 3,712 stock IDs, including 3,600 decode positions. The independent oracle matched C9 on every shared workload.
 - Pieces, Bank and Expanded each passed 391 untimed decode checks across 13 prompts, including all layer attention outputs, appended FP16 keys and values, logits and greedy IDs. All 47 full-state checks per route passed. For Expanded these check prepared replicas and recovery of original FP16 KV. The 77 frozen comparisons also passed. Raw tensors are unavailable, so the recorded comparison flags are the evidence for bitwise equality.
-- [Compact](C10_exact_attention/results/qualification.csv) failed on C1 request 2, output 2. Layer 0 attention differed and layer 1 prepared state changed. Both executions chose ID 5567. Compact was excluded from live measurements. The test changed grouping and strides together, so it cannot identify which triggered drift.
+- [Compact](#notebook-outputs) failed on C1 request 2, output 2. Layer 0 attention differed and layer 1 prepared state changed. Both executions chose ID 5567. Compact was excluded from live measurements. The test changed grouping and strides together, so it cannot identify which triggered drift.
 - Expanded costs **273 MiB per full-capacity slot** compared with 22.75 MiB FP16. Eight full Expanded slots would use 2,184 MiB for KV alone. One live request reached about 3,335 MiB of total PyTorch allocation. Multi-stream peak, graph ownership under interleaving, and timing under pressure remain open.
 
 ## Next decision
@@ -75,6 +75,20 @@ At 768 this is **98.1% fewer DRAM write bytes and 13.5% less total traffic**. Re
 
 For competition, the next independent check is C8A adaptive with only the decoder changed. Use the same multi-request callback clock, interleave the eight cache owners, exercise prefix hits and slot reuse, and check exact IDs, worst first-decode stalls, TTFT, makespan and memory. The present experiment cannot certify a score.
 
-## Reproduction
+## Profiler data
 
-Run `python3 C10_audit.py` in this directory. It verifies the 54 files against the ZIP, compares the worker with the notebook, rebuilds ten result tables in a temporary directory and reads the four counter ranges. I corrected two report lookups in the notebook. The launcher wrote site before mode in each trace filename, and the stage classifier needed the trace's event array. The original ZIP, extracted results and worker remain unchanged. The restored tables are [C10-traffic.csv](C10-traffic.csv) and [C10-kernel_stages.csv](C10-kernel_stages.csv). Run `python3 C10_plot.py` with NumPy and Matplotlib to regenerate the figure.
+The original analysis corrected two profiler lookups. The launcher wrote site before mode in trace filenames, and the stage classifier needed the trace’s event array. The [notebook](../C10_exact_attention.ipynb) includes the corrected lookups.
+
+## Notebook outputs
+
+Run the linked notebook to generate the export. The paths below are inside the ZIP. The repository contains the notebook source. The exported data and separate audit scripts were kept outside GitHub.
+
+[C10_exact_attention.ipynb](../C10_exact_attention.ipynb) → `C10_exact_attention.zip`
+
+| Measurement | File in the export |
+|---|---|
+| C10's paired interventions | `C10_exact_attention/results/effects.csv` |
+| attention-only experiment | `C10_exact_attention/results/levels.csv` |
+| raw stages | `C10_exact_attention/results/stages.csv` |
+| growth | `C10_exact_attention/results/growth.csv` |
+| Compact | `C10_exact_attention/results/qualification.csv` |
